@@ -41,9 +41,10 @@
     <text x="34" y="184" font-family="Inter, Arial, sans-serif" font-size="17" fill="#5c667a">when you ask it to.</text>
   </g>
 
-  <g transform="translate(216 520)">
-    <rect width="768" height="78" rx="14" fill="#edf4ff" stroke="#c8dcff"/>
-    <text x="34" y="48" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="700" fill="#214a8f">Result:</text>
-    <text x="112" y="48" font-family="Inter, Arial, sans-serif" font-size="21" fill="#214a8f">a repeatable reading workflow for Zotero collections, not a one-off manual chore.</text>
+  <g transform="translate(180 520)">
+    <rect width="840" height="112" rx="14" fill="#edf4ff" stroke="#c8dcff"/>
+    <text x="34" y="44" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="700" fill="#214a8f">Result:</text>
+    <text x="112" y="44" font-family="Inter, Arial, sans-serif" font-size="21" fill="#214a8f">a repeatable reading workflow for Zotero collections,</text>
+    <text x="112" y="76" font-family="Inter, Arial, sans-serif" font-size="21" fill="#214a8f">not a one-off manual chore.</text>
   </g>
 </svg>

@@ -15,7 +15,7 @@ Researchers often collect papers faster than they can read and organize them. Zo
 - Use template-only mode for manual reading, or LLM mode for first-pass summaries.
 - Customize note headings, note language, research topic, and model provider.
 
-![Generated note preview](docs/assets/note-preview.svg)
+![Generated note preview](docs/assets/note-preview.png)
 
 The tool can work in two modes:
 
