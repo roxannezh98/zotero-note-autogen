@@ -1,0 +1,31 @@
+{
+  "zotero_api_key": "PASTE_YOUR_ZOTERO_API_KEY_HERE",
+  "zotero_library_id": "YOUR_ZOTERO_LIBRARY_ID",
+  "collection_name": "speech recognition",
+  "insecure_tls": false,
+  "dry_run": true,
+  "update_existing_notes": false,
+  "llm_enabled": false,
+  "llm_api_key": "PASTE_YOUR_LLM_API_KEY_HERE",
+  "llm_base_url": "https://api.openai.com/v1",
+  "llm_model": "gpt-4.1-mini",
+  "llm_temperature": 0.2,
+  "fulltext_dir": "fulltext",
+  "max_fulltext_chars": 12000,
+  "note_language": "English",
+  "research_topic": "speech recognition",
+  "review_output_path": "literature_review.md",
+  "review_title": "Literature Review",
+  "review_focus": "speech recognition",
+  "review_max_sources": 60,
+  "review_max_abstract_chars": 1600,
+  "review_max_fulltext_chars_per_item": 2500,
+  "headings": [
+    "Key Findings",
+    "Methods and Contributions",
+    "Experimental Design",
+    "Experimental Procedure",
+    "Figures and Tables",
+    "Relevant Insights"
+  ]
+}
