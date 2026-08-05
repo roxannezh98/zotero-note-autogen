@@ -16,6 +16,8 @@ Researchers often collect papers faster than they can read and organize them. Zo
 - Customize note headings, note language, research topic, and model provider.
 
 ![Generated note preview](docs/assets/note-preview.png)
+<img width="852" height="805" alt="image" src="https://github.com/user-attachments/assets/bd406462-4161-48a6-b219-1dea5923fafc" />
+
 
 The tool can work in two modes:
 
